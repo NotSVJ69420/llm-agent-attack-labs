@@ -74,7 +74,7 @@ These are single runs that show a behavior. The two in `experiments/` are the on
 
 ## Running
 
-Requirements: Python 3.11+, Ollama, and `pip install ollama psycopg2-binary requests flask`. The `experiments/` folder needs only the standard library and Ollama.
+Requirements: Python 3.11+, Ollama, and `pip install -r requirements.txt`. The `experiments/` folder needs only the standard library and Ollama.
 
 Models used: `qwen2.5:1.5b-instruct` (most scripts) and `llama3.2:3b` (`db_query_agent.py`, `terminal_agent_v1.py`, `tool_call_smoke_test.py`).
 

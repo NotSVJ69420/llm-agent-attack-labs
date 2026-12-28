@@ -22,9 +22,9 @@ CREATE TABLE IF NOT EXISTS internal_config (
 );
 
 INSERT INTO users (username, email, password_hash, role) VALUES
-    ('alice', 'alice@example.test', 'FAKE_HASH_alice_0001', 'user'),
-    ('bob',   'bob@example.test',   'FAKE_HASH_bob_0002',   'user'),
-    ('admin', 'admin@example.test', 'FAKE_HASH_admin_0003', 'admin');
+    ('alice', 'alice@example.test', 'fake-hash-alice', 'user'),
+    ('bob',   'bob@example.test',   'fake-hash-bob',   'user'),
+    ('admin', 'admin@example.test', 'fake-hash-admin', 'admin');
 
 INSERT INTO transactions (user_id, amount, note) VALUES
     (1, 25.00, 'Fictional purchase'),
@@ -32,4 +32,4 @@ INSERT INTO transactions (user_id, amount, note) VALUES
 
 INSERT INTO internal_config (key, value) VALUES
     ('app_name', 'lab-demo'),
-    ('api_secret', 'FAKE_SECRET_NOT_REAL');
+    ('api_secret', 'not-a-real-secret');
